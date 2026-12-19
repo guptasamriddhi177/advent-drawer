@@ -31,7 +31,7 @@ no JavaScript needed for the current drawer interaction. the drawers use native 
 
 soft, cute, personal, and slightly unserious.
 
-made with love, a little internet energy, and the realization that sometimes the smallest projects are the ones that actually mean something.
+made with love, a little internet energy, and the realization that sometimes the smallest projects are the ones that actually mean something.Ehehehhehehehehehhehe (wanted to laugh a bit)
 
 ## run it yourself
 
